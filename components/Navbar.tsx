@@ -8,7 +8,8 @@ import appStore from "../public/Images/appstore.svg";
 
 const PLAY_STORE_URL =
   "https://play.google.com/store/apps/details?id=com.xpulsar.titurf";
-const APP_STORE_URL = "https://apps.apple.com/in/app/ti-turf/id6796342251";
+const LOGIN_URL = "https://app.titurf.in/login";
+const APP_STORE_URL ="https://apps.apple.com/in/app/ti-turf/id6796342251";
 
 function isApple() {
   const ua = navigator.userAgent;
@@ -58,6 +59,16 @@ export default function Navbar() {
             {/* <FaYoutube /> */}
             <TbWorld />
 
+          </a>
+
+          <a
+            href={LOGIN_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Login"
+            className=" h-8 sm:h-9 md:h-10 px-3 sm:px-4 md:px-5 flex items-center justify-center rounded-full bg-white/30 backdrop-blur-sm text-white text-[10px] sm:text-xs md:text-sm font-semibold whitespace-nowrap hover:bg-white/40 transition "
+          >
+            Login
           </a>
 
           <a
